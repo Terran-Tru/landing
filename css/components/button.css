@@ -1,0 +1,14 @@
+.button-primary{
+    background-color: rgb(1, 166, 249);
+    border-radius: 5px;
+    color: whitesmoke;
+    box-shadow: 5px 5px 5px gray;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.button-primary a:hover{
+    background-color: black;
+    color: yellow;
+}

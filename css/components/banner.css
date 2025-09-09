@@ -1,0 +1,24 @@
+.banner{
+    background-size: cover;
+    border-radius: 10px;
+    background-position: center;
+    padding: 200px 0;
+    width: 900px;
+    margin: 0 auto;
+    justify-content: center;
+    box-shadow: 5px 5px 5px grey;
+}
+
+.banner h1{
+    color: black;
+}
+
+.banner p{
+    color: black;
+    font-size: medium;
+    text-shadow: 0.5;
+}
+
+.banner img{
+    opacity: 0.5;
+}
